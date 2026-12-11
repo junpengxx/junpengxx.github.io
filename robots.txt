@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://junpengxx.github.io/sitemap.xml
